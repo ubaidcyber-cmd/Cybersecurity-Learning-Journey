@@ -1,0 +1,36 @@
+# Wireshark - Network Traffic Analysis
+
+About
+
+This folder contains my Wireshark learning notes and practical exercises. I am learning how to capture, monitor, and analyze network traffic as part of my Cyber Security journey.
+
+Topics Covered
+
+- Introduction to Wireshark
+- Wireshark Interface
+- Network Interface Selection
+- Packet Capturing
+- Packet Analysis
+- Packet Filtering
+- TCP Protocol
+- UDP Protocol
+- IP Address Analysis
+- Source and Destination Addresses
+- Network Traffic Monitoring
+- Basic Network Troubleshooting
+
+Practical Experience
+
+- Installed and explored Wireshark.
+- Captured live network traffic.
+- Monitored network packets.
+- Identified TCP traffic.
+- Explored packet details and protocol information.
+- Practiced basic network traffic analysis.
+
+Tool Used
+
+- Wireshark
+
+Author: Ubaid ur Raza
+Field: Cyber Security
