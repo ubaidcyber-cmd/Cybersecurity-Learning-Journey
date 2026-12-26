@@ -1,0 +1,51 @@
+# Nmap - Network Scanning
+
+About
+
+This folder contains my Nmap learning notes and practical exercises. Nmap (Network Mapper) is a network scanning tool used to discover hosts, identify open ports, and gather information about network services.
+
+Topics Covered
+
+- Introduction to Nmap
+- Nmap Installation and Version Checking
+- Host Discovery
+- Port Scanning
+- TCP and UDP Scanning
+- Service and Version Detection
+- Operating System Detection
+- Network Scanning Techniques
+- Scan Timing and Performance
+- Scan Results and Output Formats
+- IPv4 and IPv6 Scanning
+- Network Path Tracing
+
+Commands Practiced
+
+- nmap --version
+- nmap --help
+- nmap -sn
+- nmap -p
+- nmap -F
+- nmap -sV
+- nmap -O
+- nmap -sT
+- nmap -sU
+- nmap -sC
+- nmap -A
+- nmap -Pn
+- nmap --open
+- nmap -oN
+- nmap -oX
+- nmap -oA
+- nmap --traceroute
+
+Practical Experience
+
+- Practiced basic and intermediate Nmap commands.
+- Explored host discovery and port scanning.
+- Learned service and version detection.
+- Explored scan output formats.
+- Practiced network scanning in learning environments
+
+Author: Ubaid ur Raza
+Field: Cyber Security
